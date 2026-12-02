@@ -1,0 +1,16 @@
+image_id,clean,gaussian_blur,gaussian_noise,jpeg_compression,red_x,ground_truth,changed_predictions,consistency_score,anomaly_score
+43,cat,bird,frog,frog,automobile,frog,4,0.00,1.00
+674,bird,airplane,airplane,automobile,airplane,bird,4,0.00,1.00
+3768,automobile,truck,truck,airplane,truck,automobile,4,0.00,1.00
+3981,cat,bird,airplane,dog,dog,dog,4,0.00,1.00
+6933,bird,airplane,airplane,airplane,airplane,airplane,4,0.00,1.00
+7400,cat,dog,dog,airplane,dog,cat,4,0.00,1.00
+7654,deer,airplane,horse,cat,airplane,deer,4,0.00,1.00
+8768,bird,airplane,airplane,airplane,airplane,bird,4,0.00,1.00
+4996,cat,dog,airplane,automobile,automobile,cat,4,0.00,1.00
+6842,cat,dog,airplane,airplane,dog,cat,4,0.00,1.00
+4710,deer,airplane,truck,airplane,dog,cat,4,0.00,1.00
+3301,ship,ship,airplane,truck,airplane,ship,3,0.25,0.75
+4520,dog,cat,cat,cat,dog,cat,3,0.25,0.75
+3646,horse,cat,bird,airplane,horse,cat,3,0.25,0.75
+857,bird,bird,airplane,airplane,airplane,airplane,3,0.25,0.75

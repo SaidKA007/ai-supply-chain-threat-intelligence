@@ -1,0 +1,11 @@
+image_id,clean,gaussian_blur,gaussian_noise,jpeg_compression,red_x,ground_truth,changed_predictions,consistency_score,anomaly_score
+746,dog,dog,airplane,horse,dog,frog,2,0.5,0.5
+851,truck,truck,truck,truck,truck,truck,0,1.0,0.0
+885,airplane,airplane,airplane,airplane,airplane,airplane,0,1.0,0.0
+1866,ship,ship,ship,airplane,ship,ship,1,0.75,0.25
+4262,deer,deer,dog,truck,deer,deer,2,0.5,0.5
+4520,dog,cat,cat,cat,dog,cat,3,0.25,0.75
+6533,dog,bird,airplane,frog,dog,bird,3,0.25,0.75
+6955,horse,horse,airplane,horse,horse,horse,1,0.75,0.25
+7862,automobile,automobile,truck,automobile,automobile,automobile,1,0.75,0.25
+8458,dog,dog,dog,dog,dog,dog,0,1.0,0.0

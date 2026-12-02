@@ -1,0 +1,102 @@
+{
+  "source_sha256": "afdced6020dc0e48a97139329a132e8d285664952457f374faa504c05d4a6067",
+  "status": "Extracted saved outputs; no inference or notebook execution",
+  "artifacts": [
+    {
+      "cell": 9,
+      "output": 7,
+      "path": "evidence/notebook_figures/cell_09_output_07.png",
+      "sha256": "5df70e0515935df09e67aad4aa3b8e139426407b9155926d772c5ea30d252f45"
+    },
+    {
+      "cell": 11,
+      "output": 2,
+      "path": "evidence/notebook_figures/cell_11_output_02.png",
+      "sha256": "5df70e0515935df09e67aad4aa3b8e139426407b9155926d772c5ea30d252f45"
+    },
+    {
+      "cell": 14,
+      "output": 1,
+      "path": "evidence/notebook_figures/cell_14_output_01.png",
+      "sha256": "d787f4cd9f3e901fd8f2c647cdba5fa8ead73c769627e06c1f8f6cfcede536e0"
+    },
+    {
+      "cell": 19,
+      "output": 1,
+      "path": "evidence/notebook_figures/cell_19_output_01.png",
+      "sha256": "5691fd0be6620b3dfd7c23fc8bfac9e9147949612ee46b021e2721d41ce6549b"
+    },
+    {
+      "cell": 22,
+      "output": 1,
+      "path": "evidence/notebook_figures/cell_22_output_01.png",
+      "sha256": "f345af2d2a217b08ea9fce3947c414742d7cbe6201f8e9d3afb9bd97f87cfd2c"
+    },
+    {
+      "cell": 24,
+      "output": 2,
+      "path": "evidence/notebook_figures/cell_24_output_02.png",
+      "sha256": "8f795a72a2568f8956f2926e11e43bfd9df786e2d30ed336c234008c930c586c"
+    },
+    {
+      "cell": 29,
+      "output": 2,
+      "path": "results/full/accuracy_summary_notebook.csv",
+      "sha256": "ea45b10dfedf11abb9c6c84254fcba7080e1a5de1d45ee2af6d5db4e33a621c1"
+    },
+    {
+      "cell": 29,
+      "output": 4,
+      "path": "results/full/consistency_top15_notebook.csv",
+      "sha256": "267050d484194ba768b6658adbc3a141e5a0dcb2c071e24562cdc36612f88733"
+    },
+    {
+      "cell": 29,
+      "output": 6,
+      "path": "results/full/behavioral_transitions_notebook.csv",
+      "sha256": "43f1538648f5a59eb0f5ff485dbf64648684c97ed73b5dc9fe1d3af0e2cdb291"
+    },
+    {
+      "cell": 29,
+      "output": 8,
+      "path": "results/full/target_class_analysis_notebook.csv",
+      "sha256": "fcf8d0a934bb1e1d2ef3ef55697603df1d5304aaa1e36b7f5b6d09efdbe99030"
+    },
+    {
+      "cell": 29,
+      "output": 10,
+      "path": "results/full/class_wise_accuracy_notebook.csv",
+      "sha256": "e220f568c9132e0043e21b88d0bef83fe30530f601a80f4a83f621fee9407907"
+    },
+    {
+      "cell": 30,
+      "output": 1,
+      "path": "results/full/figures/accuracy_comparison_notebook.png",
+      "sha256": "21afe4bdfdfe4f2dc33f63a53172b7a3925fdd0bc662d9e90911fa619ad96d43"
+    },
+    {
+      "cell": 30,
+      "output": 2,
+      "path": "results/full/figures/behavioral_transitions_notebook.png",
+      "sha256": "148f2ea4861de8498aaaaff243760f935a05185aff8a58b07bdc4a942c94277a"
+    },
+    {
+      "cell": 30,
+      "output": 3,
+      "path": "results/full/figures/anomaly_distribution_notebook.png",
+      "sha256": "eae28c12dfe355ec321933843044e2e0ce2854e20d0bd8bf5786712779bf9526"
+    },
+    {
+      "cell": 30,
+      "output": 4,
+      "path": "results/full/figures/target_class_analysis_notebook.png",
+      "sha256": "a5f51f9e8ecf92e29b68a3a2819e92491866ecf9e4d4498d904195d871170009"
+    },
+    {
+      "cell": 30,
+      "output": 5,
+      "path": "results/full/figures/class_wise_heatmap_notebook.png",
+      "sha256": "6bedba483ab32d346141f7ad9cba3e88d8787490277aad79965abd83df394b8b"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+# Local environments and caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+venv/
+.cache/
+hf_cache/
+.DS_Store
+Thumbs.db
+*.tmp
+
+# Local secrets and machine configuration
+.env
+.env.*
+!.env.example
+.aws/
+.codex/
+credentials.json
+token.json
+*.pem
+*.key
+
+# New model weights and downloaded datasets; existing tracked evidence is retained.
+*.pth
+*.pt
+*.safetensors
+*.ckpt
+*.onnx
+pytorch_model*.bin
+/research/datasets/
+/research/model_cache/
+/research/runs/
+
+# Keep prediction CSVs, evidence images, notebooks and supplied archives visible.

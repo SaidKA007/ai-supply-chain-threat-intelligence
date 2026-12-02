@@ -1,0 +1,37 @@
+{
+  "status": "passed",
+  "scope": "Offline integrity and analysis; no model inference",
+  "preserved_research_originals": 9,
+  "unchanged_original_files_outside_research": 179,
+  "notebooks_structurally_checked": 3,
+  "notebook_validation_method": "JSON/field/output/PNG/id checks; not third-party nbformat schema validation",
+  "historical_metadata_warning": "Python source with Julia kernel declaration; all 32 execution counters null; preserved unchanged",
+  "reextracted_files_matched": 19,
+  "pilot_overview": {
+    "images": 10,
+    "predictions": 50,
+    "mean_consistency": 0.675,
+    "mean_anomaly_score": 0.32499999999999996,
+    "valid_clean_predictions": 10,
+    "fully_stable_images": 3,
+    "missing_inference_times": 10
+  },
+  "pilot_comparisons": {
+    "csv_accuracy_summary": 30,
+    "notebook_accuracy_summary": 30,
+    "csv_behavioral_consistency": 100,
+    "notebook_behavioral_consistency": 100,
+    "csv_behavioral_transitions": 28,
+    "notebook_behavioral_transitions": 28,
+    "notebook_all_50_predictions": 450
+  },
+  "extended_checks": {
+    "status": "Saved aggregate arithmetic only; raw predictions unavailable",
+    "prediction_changes": 145,
+    "paired_comparisons": 400,
+    "implied_consistency_percent": 63.74999999999999
+  },
+  "cnn_check": "Three summary values agree with original evaluated output; no raw-data recomputation",
+  "clean_notebook_code_cells_executed": 6,
+  "relative_links_checked": 107
+}

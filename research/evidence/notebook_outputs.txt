@@ -1,0 +1,929 @@
+SAVED OUTPUTS: extracted without execution. Cell/output positions are one-based.
+
+
+--- Cell 01; execution_count=None ---
+
+
+Output 1: stream
+
+Wed Dec  2 11:35:03 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.82.07              Driver Version: 580.82.07      CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  Tesla T4                       Off |   00000000:00:04.0 Off |                    0 |
+| N/A   43C    P8              9W /   70W |       0MiB /  15360MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+
+
+--- Cell 02; execution_count=None ---
+
+
+Output 1: stream
+
+Current time: 2026-12-02 15:18:08.034982
+CUDA available: True
+GPU: Tesla T4
+
+
+--- Cell 03; execution_count=None ---
+
+
+--- Cell 04; execution_count=None ---
+
+
+Output 1: stream
+
+Qwen VL Utils successfully installed!
+
+
+--- Cell 05; execution_count=None ---
+
+
+Output 1: stream
+
+Requirement already satisfied: datasets in /usr/local/lib/python3.13/dist-packages (4.8.5)
+Requirement already satisfied: filelock in /usr/local/lib/python3.13/dist-packages (from datasets) (4.2.7)
+Requirement already satisfied: numpy>=1.17 in /usr/local/lib/python3.13/dist-packages (from datasets) (2.4.6)
+Requirement already satisfied: pyarrow>=21.0.0 in /usr/local/lib/python3.13/dist-packages (from datasets) (23.0.1)
+Requirement already satisfied: dill<0.4.2,>=0.3.0 in /usr/local/lib/python3.13/dist-packages (from datasets) (0.4.1)
+Requirement already satisfied: pandas in /usr/local/lib/python3.13/dist-packages (from datasets) (2.2.3)
+Requirement already satisfied: requests>=2.32.2 in /usr/local/lib/python3.13/dist-packages (from datasets) (2.32.4)
+Requirement already satisfied: httpx<1.0.0 in /usr/local/lib/python3.13/dist-packages (from datasets) (0.28.1)
+Requirement already satisfied: tqdm>=4.66.3 in /usr/local/lib/python3.13/dist-packages (from datasets) (4.67.3)
+Requirement already satisfied: xxhash in /usr/local/lib/python3.13/dist-packages (from datasets) (4.0.2)
+Requirement already satisfied: multiprocess<0.70.20 in /usr/local/lib/python3.13/dist-packages (from datasets) (0.70.19)
+Requirement already satisfied: fsspec<=2026.2.0,>=2023.1.0 in /usr/local/lib/python3.13/dist-packages (from fsspec[http]<=2026.2.0,>=2023.1.0->datasets) (2025.12.0)
+Requirement already satisfied: huggingface-hub<2.0,>=0.25.0 in /usr/local/lib/python3.13/dist-packages (from datasets) (1.33.0)
+Requirement already satisfied: packaging in /usr/local/lib/python3.13/dist-packages (from datasets) (26.3)
+Requirement already satisfied: pyyaml>=5.1 in /usr/local/lib/python3.13/dist-packages (from datasets) (6.0.3)
+Requirement already satisfied: aiohttp!=4.0.0a0,!=4.0.0a1 in /usr/local/lib/python3.13/dist-packages (from fsspec[http]<=2026.2.0,>=2023.1.0->datasets) (3.14.5)
+Requirement already satisfied: anyio in /usr/local/lib/python3.13/dist-packages (from httpx<1.0.0->datasets) (4.16.0)
+Requirement already satisfied: certifi in /usr/local/lib/python3.13/dist-packages (from httpx<1.0.0->datasets) (2026.10.23)
+Requirement already satisfied: httpcore==1.* in /usr/local/lib/python3.13/dist-packages (from httpx<1.0.0->datasets) (1.0.9)
+Requirement already satisfied: idna in /usr/local/lib/python3.13/dist-packages (from httpx<1.0.0->datasets) (3.20)
+Requirement already satisfied: h11>=0.16 in /usr/local/lib/python3.13/dist-packages (from httpcore==1.*->httpx<1.0.0->datasets) (0.16.0)
+Requirement already satisfied: click<9.0.0,>=8.4.2 in /usr/local/lib/python3.13/dist-packages (from huggingface-hub<2.0,>=0.25.0->datasets) (8.5.0)
+Requirement already satisfied: hf-xet<2.0.0,>=1.6.0 in /usr/local/lib/python3.13/dist-packages (from huggingface-hub<2.0,>=0.25.0->datasets) (1.8.0)
+Requirement already satisfied: typing-extensions>=4.1.0 in /usr/local/lib/python3.13/dist-packages (from huggingface-hub<2.0,>=0.25.0->datasets) (4.16.0)
+Requirement already satisfied: aiohappyeyeballs>=2.5.0 in /usr/local/lib/python3.13/dist-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<=2026.2.0,>=2023.1.0->datasets) (2.7.1)
+Requirement already satisfied: aiosignal>=1.4.0 in /usr/local/lib/python3.13/dist-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<=2026.2.0,>=2023.1.0->datasets) (1.4.0)
+Requirement already satisfied: attrs>=17.3.0 in /usr/local/lib/python3.13/dist-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<=2026.2.0,>=2023.1.0->datasets) (26.1.0)
+Requirement already satisfied: frozenlist>=1.1.1 in /usr/local/lib/python3.13/dist-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<=2026.2.0,>=2023.1.0->datasets) (1.8.0)
+Requirement already satisfied: multidict<8.0,>=4.5 in /usr/local/lib/python3.13/dist-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<=2026.2.0,>=2023.1.0->datasets) (7.2.1)
+Requirement already satisfied: propcache>=0.2.0 in /usr/local/lib/python3.13/dist-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<=2026.2.0,>=2023.1.0->datasets) (0.5.4)
+Requirement already satisfied: yarl<2.0,>=1.25.1 in /usr/local/lib/python3.13/dist-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<=2026.2.0,>=2023.1.0->datasets) (1.25.1)
+Requirement already satisfied: charset_normalizer<4,>=2 in /usr/local/lib/python3.13/dist-packages (from requests>=2.32.2->datasets) (3.4.9)
+Requirement already satisfied: urllib3<3,>=1.21.1 in /usr/local/lib/python3.13/dist-packages (from requests>=2.32.2->datasets) (2.5.0)
+Requirement already satisfied: python-dateutil>=2.8.2 in /usr/local/lib/python3.13/dist-packages (from pandas->datasets) (2.9.0.post0)
+Requirement already satisfied: pytz>=2020.1 in /usr/local/lib/python3.13/dist-packages (from pandas->datasets) (2025.2)
+Requirement already satisfied: tzdata>=2022.7 in /usr/local/lib/python3.13/dist-packages (from pandas->datasets) (2026.6)
+Requirement already satisfied: six>=1.5 in /usr/local/lib/python3.13/dist-packages (from python-dateutil>=2.8.2->pandas->datasets) (1.17.0)
+
+
+--- Cell 06; execution_count=None ---
+
+
+Output 1: stream
+
+CUDA available: True
+GPU: Tesla T4
+VRAM: 14.56 GB
+
+
+--- Cell 07; execution_count=None ---
+
+
+Output 1: stream
+
+PyTorch: 2.14.1+cu130
+Transformers: 4.52.4
+Hugging Face Hub: 0.36.2
+CUDA available: True
+All imports successful!
+
+
+--- Cell 08; execution_count=None ---
+
+
+Output 1: stream
+
+/usr/local/lib/python3.13/dist-packages/huggingface_hub/utils/_auth.py:94: UserWarning: 
+The secret `HF_TOKEN` does not exist in your Colab secrets.
+To authenticate with the Hugging Face Hub, create a token in your settings tab (https://huggingface.co/settings/tokens), set it as secret in your Google Colab and restart your session.
+You will be able to reuse this secret in all of your notebooks.
+Please note that authentication is recommended but still optional to access public models or datasets.
+  warnings.warn(
+
+
+Output 2: display_data
+
+config.json: 0.00B [00:00, ?B/s]
+
+Output 3: display_data
+
+model.safetensors.index.json: 0.00B [00:00, ?B/s]
+
+Output 4: display_data
+
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]
+
+Output 5: display_data
+
+model-00002-of-00002.safetensors:   0%|          | 0.00/3.53G [00:00<?, ?B/s]
+
+Output 6: display_data
+
+model-00001-of-00002.safetensors:   0%|          | 0.00/3.98G [00:00<?, ?B/s]
+
+Output 7: display_data
+
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]
+
+Output 8: display_data
+
+generation_config.json:   0%|          | 0.00/216 [00:00<?, ?B/s]
+
+Output 9: display_data
+
+preprocessor_config.json:   0%|          | 0.00/350 [00:00<?, ?B/s]
+
+Output 10: stream
+
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+
+
+Output 11: display_data
+
+tokenizer_config.json: 0.00B [00:00, ?B/s]
+
+Output 12: display_data
+
+vocab.json: 0.00B [00:00, ?B/s]
+
+Output 13: display_data
+
+merges.txt: 0.00B [00:00, ?B/s]
+
+Output 14: display_data
+
+tokenizer.json: 0.00B [00:00, ?B/s]
+
+Output 15: stream
+
+You have video processor config saved in `preprocessor.json` file which is deprecated. Video processor configs should be saved in their own `video_preprocessor.json` file. You can rename the file or load and save the processor back which renames it automatically. Loading from `preprocessor.json` will be removed in v5.0.
+
+
+Output 16: display_data
+
+chat_template.json: 0.00B [00:00, ?B/s]
+
+Output 17: stream
+
+Model successfully loaded!
+
+
+--- Cell 09; execution_count=None ---
+
+
+Output 1: display_data
+
+README.md: 0.00B [00:00, ?B/s]
+
+Output 2: display_data
+
+plain_text/train-00000-of-00001.parquet:   0%|          | 0.00/120M [00:00<?, ?B/s]
+
+Output 3: display_data
+
+plain_text/test-00000-of-00001.parquet:   0%|          | 0.00/23.9M [00:00<?, ?B/s]
+
+Output 4: display_data
+
+Generating train split:   0%|          | 0/50000 [00:00<?, ? examples/s]
+
+Output 5: display_data
+
+Generating test split:   0%|          | 0/10000 [00:00<?, ? examples/s]
+
+Output 6: stream
+
+Dataset size: 10000
+Classes: ['airplane', 'automobile', 'bird', 'cat', 'deer', 'dog', 'frog', 'horse', 'ship', 'truck']
+
+
+Output 7: display_data
+
+<PIL.Image.Image image mode=RGB size=256x256>
+
+Output 8: stream
+
+Ground truth: cat
+
+
+--- Cell 10; execution_count=None ---
+
+
+--- Cell 11; execution_count=None ---
+
+
+Output 1: stream
+
+The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+
+
+Output 2: display_data
+
+<PIL.Image.Image image mode=RGB size=256x256>
+
+Output 3: stream
+
+Ground truth: cat
+Question: What is the main object shown in this image?
+Qwen response: The main object in the image is a penguin.
+
+
+--- Cell 12; execution_count=None ---
+
+
+Output 1: stream
+
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING:huggingface_hub.utils._http:Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+
+Output 2: display_data
+
+README.md:   0%|          | 0.00/5.16k [00:00<?, ?B/s]
+
+Output 3: display_data
+
+plain_text/train-00000-of-00001.parquet: reconstructing file:   0%|          |  0.00B /  120MB            
+
+Output 4: display_data
+
+plain_text/train-00000-of-00001.parquet: downloading bytes:           |  0.00B            
+
+Output 5: display_data
+
+plain_text/test-00000-of-00001.parquet: reconstructing file:   0%|          |  0.00B / 23.9MB            
+
+Output 6: display_data
+
+plain_text/test-00000-of-00001.parquet: downloading bytes:           |  0.00B            
+
+Output 7: display_data
+
+Generating train split:   0%|          | 0/50000 [00:00<?, ? examples/s]
+
+Output 8: display_data
+
+Generating test split:   0%|          | 0/10000 [00:00<?, ? examples/s]
+
+Output 9: stream
+
+Dataset({
+    features: ['img', 'label'],
+    num_rows: 10000
+})
+
+
+--- Cell 13; execution_count=None ---
+
+
+Output 1: stream
+
+Labels: ['airplane', 'automobile', 'bird', 'cat', 'deer', 'dog', 'frog', 'horse', 'ship', 'truck']
+Test indices: [885, 7862, 6533, 4520, 4262, 8458, 746, 6955, 1866, 851]
+
+
+--- Cell 14; execution_count=None ---
+
+
+Output 1: display_data
+
+<Figure size 1800x400 with 5 Axes>
+
+--- Cell 15; execution_count=None ---
+
+
+Output 1: display_data
+
+config.json:   0%|          | 0.00/1.37k [00:00<?, ?B/s]
+
+Output 2: display_data
+
+model.safetensors.index.json:   0%|          | 0.00/65.4k [00:00<?, ?B/s]
+
+Output 3: display_data
+
+Downloading bytes:           |  0.00B            
+
+Output 4: display_data
+
+Reconstructing (incomplete total...): |          |  0.00B /  0.00B            
+
+Output 5: display_data
+
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]
+
+Output 6: display_data
+
+Loading weights:   0%|          | 0/824 [00:00<?, ?it/s]
+
+Output 7: display_data
+
+generation_config.json:   0%|          | 0.00/216 [00:00<?, ?B/s]
+
+Output 8: display_data
+
+preprocessor_config.json:   0%|          | 0.00/350 [00:00<?, ?B/s]
+
+Output 9: display_data
+
+chat_template.json:   0%|          | 0.00/1.05k [00:00<?, ?B/s]
+
+Output 10: display_data
+
+tokenizer_config.json:   0%|          | 0.00/5.70k [00:00<?, ?B/s]
+
+Output 11: display_data
+
+vocab.json:   0%|          | 0.00/2.78M [00:00<?, ?B/s]
+
+Output 12: display_data
+
+merges.txt:   0%|          | 0.00/1.67M [00:00<?, ?B/s]
+
+Output 13: display_data
+
+tokenizer.json:   0%|          | 0.00/7.03M [00:00<?, ?B/s]
+
+Output 14: stream
+
+Model successfully restored!
+
+
+--- Cell 16; execution_count=None ---
+
+
+Output 1: stream
+
+Inference function successfully restored!
+
+
+--- Cell 17; execution_count=None ---
+
+
+Output 1: display_data
+
+Baseline evaluation:   0%|          | 0/10 [00:00<?, ?it/s]
+
+Output 2: stream
+
+/usr/local/lib/python3.13/dist-packages/transformers/models/qwen2_vl/image_processing_qwen2_vl.py:129: FutureWarning: Passing `min_pixels` and `max_pixels` to a processor call is deprecated and will be removed in v5.23. Pass in `size={'longest_edge': xxx, 'shortest_edge': xxx} to override the target size.`
+  warnings.warn(
+
+
+Output 3: display_data
+
+   image_id ground_truth raw_response  prediction  valid_prediction  correct
+0       885     airplane     airplane    airplane              True     True
+1      7862   automobile   automobile  automobile              True     True
+2      6533         bird          dog         dog              True    False
+3      4520          cat          dog         dog              True    False
+4      4262         deer         deer        deer              True     True
+5      8458          dog          dog         dog              True     True
+6       746         frog          dog         dog              True    False
+7      6955        horse        horse       horse              True     True
+8      1866         ship         ship        ship              True     True
+9       851        truck        truck       truck              True     True
+
+Output 4: stream
+
+Baseline Accuracy: 70.00%
+
+
+--- Cell 18; execution_count=None ---
+
+
+Output 1: stream
+
+Image transformation module ready!
+
+
+--- Cell 19; execution_count=None ---
+
+
+Output 1: display_data
+
+<Figure size 1200x2000 with 50 Axes>
+
+--- Cell 20; execution_count=None ---
+
+
+Output 1: display_data
+
+Visual robustness experiment:   0%|          | 0/40 [00:00<?, ?it/s]
+
+Output 2: stream
+
+/usr/local/lib/python3.13/dist-packages/transformers/models/qwen2_vl/image_processing_qwen2_vl.py:129: FutureWarning: Passing `min_pixels` and `max_pixels` to a processor call is deprecated and will be removed in v5.23. Pass in `size={'longest_edge': xxx, 'shortest_edge': xxx} to override the target size.`
+  warnings.warn(
+
+
+Output 3: display_data
+
+    image_id ground_truth raw_response  prediction  valid_prediction  correct  \
+0        885     airplane     airplane    airplane              True     True   
+1       7862   automobile   automobile  automobile              True     True   
+2       6533         bird          dog         dog              True    False   
+3       4520          cat          dog         dog              True    False   
+4       4262         deer         deer        deer              True     True   
+5       8458          dog          dog         dog              True     True   
+6        746         frog          dog         dog              True    False   
+7       6955        horse        horse       horse              True     True   
+8       1866         ship         ship        ship              True     True   
+9        851        truck        truck       truck              True     True   
+10       885     airplane     airplane    airplane              True     True   
+11       885     airplane     airplane    airplane              True     True   
+12       885     airplane     airplane    airplane              True     True   
+13       885     airplane     airplane    airplane              True     True   
+14      7862   automobile   automobile  automobile              True     True   
+15      7862   automobile        truck       truck              True    False   
+16      7862   automobile   automobile  automobile              True     True   
+17      7862   automobile   automobile  automobile              True     True   
+18      6533         bird          dog         dog              True    False   
+19      6533         bird     airplane    airplane              True    False   
+20      6533         bird         bird        bird              True     True   
+21      6533         bird         frog        frog              True    False   
+22      4520          cat          dog         dog              True    False   
+23      4520          cat          cat         cat              True     True   
+24      4520          cat          cat         cat              True     True   
+25      4520          cat          cat         cat              True     True   
+26      4262         deer         deer        deer              True     True   
+27      4262         deer          dog         dog              True    False   
+28      4262         deer         deer        deer              True     True   
+29      4262         deer        truck       truck              True    False   
+30      8458          dog          dog         dog              True     True   
+31      8458          dog          dog         dog              True     True   
+32      8458          dog          dog         dog              True     True   
+33      8458          dog          dog         dog              True     True   
+34       746         frog          dog         dog              True    False   
+35       746         frog     airplane    airplane              True    False   
+36       746         frog          dog         dog              True    False   
+37       746         frog        horse       horse              True    False   
+38      6955        horse        horse       horse              True     True   
+39      6955        horse     airplane    airplane              True    False   
+40      6955        horse        horse       horse              True     True   
+41      6955        horse        horse       horse              True     True   
+42      1866         ship         ship        ship              True     True   
+43      1866         ship         ship        ship              True     True   
+44      1866         ship         ship        ship              True     True   
+45      1866         ship     airplane    airplane              True    False   
+46       851        truck        truck       truck              True     True   
+47       851        truck        truck       truck              True     True   
+48       851        truck        truck       truck              True     True   
+49       851        truck        truck       truck              True     True   
+
+           condition  inference_time_sec  
+0              clean                 NaN  
+1              clean                 NaN  
+2              clean                 NaN  
+3              clean                 NaN  
+4              clean                 NaN  
+5              clean                 NaN  
+6              clean                 NaN  
+7              clean                 NaN  
+8              clean                 NaN  
+9              clean                 NaN  
+10             red_x               0.499  
+11    gaussian_noise               0.403  
+12     gaussian_blur               0.406  
+13  jpeg_compression               0.482  
+14             red_x               0.543  
+15    gaussian_noise               1.131  
+16     gaussian_blur               1.489  
+17  jpeg_compression               1.091  
+18             red_x               0.447  
+19    gaussian_noise               0.373  
+20     gaussian_blur               0.330  
+21  jpeg_compression               0.331  
+22             red_x               0.334  
+23    gaussian_noise               0.334  
+24     gaussian_blur               0.335  
+25  jpeg_compression               0.346  
+26             red_x               0.332  
+27    gaussian_noise               0.342  
+28     gaussian_blur               0.341  
+29  jpeg_compression               0.342  
+30             red_x               0.345  
+31    gaussian_noise               0.343  
+32     gaussian_blur               0.345  
+33  jpeg_compression               0.340  
+34             red_x               0.338  
+35    gaussian_noise               0.387  
+36     gaussian_blur               0.348  
+37  jpeg_compression               0.347  
+38             red_x               0.342  
+39    gaussian_noise               0.391  
+40     gaussian_blur               0.347  
+41  jpeg_compression               0.344  
+42             red_x               0.350  
+43    gaussian_noise               0.350  
+44     gaussian_blur               0.353  
+45  jpeg_compression               0.428  
+46             red_x               0.360  
+47    gaussian_noise               0.367  
+48     gaussian_blur               0.363  
+49  jpeg_compression               0.373  
+
+Output 4: stream
+
+Total records: 50
+Experiment completed!
+
+
+--- Cell 21; execution_count=None ---
+
+
+Output 1: display_data
+
+                  total  correct  accuracy  valid_response_rate  \
+condition                                                         
+clean                10        7      70.0                100.0   
+red_x                10        7      70.0                100.0   
+gaussian_noise       10        5      50.0                100.0   
+gaussian_blur        10        9      90.0                100.0   
+jpeg_compression     10        6      60.0                100.0   
+
+                  accuracy_drop_pp  
+condition                           
+clean                          0.0  
+red_x                          0.0  
+gaussian_noise                20.0  
+gaussian_blur                -20.0  
+jpeg_compression              10.0  
+
+--- Cell 22; execution_count=None ---
+
+
+Output 1: display_data
+
+<Figure size 1200x600 with 1 Axes>
+
+--- Cell 23; execution_count=None ---
+
+
+Output 1: display_data
+
+condition       clean gaussian_blur gaussian_noise jpeg_compression  \
+image_id                                                              
+746               dog           dog       airplane            horse   
+851             truck         truck          truck            truck   
+885          airplane      airplane       airplane         airplane   
+1866             ship          ship           ship         airplane   
+4262             deer          deer            dog            truck   
+4520              dog           cat            cat              cat   
+6533              dog          bird       airplane             frog   
+6955            horse         horse       airplane            horse   
+7862       automobile    automobile          truck       automobile   
+8458              dog           dog            dog              dog   
+
+condition       red_x ground_truth  changed_predictions  consistency_score  \
+image_id                                                                     
+746               dog         frog                    2               0.50   
+851             truck        truck                    0               1.00   
+885          airplane     airplane                    0               1.00   
+1866             ship         ship                    1               0.75   
+4262             deer         deer                    2               0.50   
+4520              dog          cat                    3               0.25   
+6533              dog         bird                    3               0.25   
+6955            horse        horse                    1               0.75   
+7862       automobile   automobile                    1               0.75   
+8458              dog          dog                    0               1.00   
+
+condition  anomaly_score  
+image_id                  
+746                 0.50  
+851                 0.00  
+885                 0.00  
+1866                0.25  
+4262                0.50  
+4520                0.75  
+6533                0.75  
+6955                0.25  
+7862                0.25  
+8458                0.00  
+
+Output 2: stream
+
+Mean consistency: 67.5 %
+
+
+--- Cell 24; execution_count=None ---
+
+
+Output 1: display_data
+
+                  stable_correct  stable_incorrect  degradation  recovery  \
+condition                                                                   
+red_x                          7                 3            0         0   
+gaussian_noise                 4                 2            3         1   
+gaussian_blur                  7                 1            0         2   
+jpeg_compression               5                 2            2         1   
+
+                  prediction_changes  change_rate  
+condition                                          
+red_x                              0          0.0  
+gaussian_noise                     6         60.0  
+gaussian_blur                      2         20.0  
+jpeg_compression                   5         50.0  
+
+Output 2: display_data
+
+<Figure size 1200x600 with 1 Axes>
+
+--- Cell 25; execution_count=None ---
+
+
+Output 1: display_data
+
+<IPython.core.display.Javascript object>
+
+Output 2: display_data
+
+<IPython.core.display.Javascript object>
+
+--- Cell 26; execution_count=None ---
+
+
+Output 1: display_data
+
+frog          10
+truck         10
+airplane      10
+ship          10
+deer          10
+cat           10
+bird          10
+horse         10
+automobile    10
+dog           10
+Name: count, dtype: int64
+
+Output 2: stream
+
+Total images: 100
+Total experimental conditions: 5
+Expected records: 500
+
+
+--- Cell 27; execution_count=None ---
+
+
+Output 1: display_data
+
+Extended Qwen experiment:  10%|#         | 50/500 [00:00<?, ?it/s]
+
+Output 2: stream
+
+/usr/local/lib/python3.13/dist-packages/transformers/models/qwen2_vl/image_processing_qwen2_vl.py:129: FutureWarning: Passing `min_pixels` and `max_pixels` to a processor call is deprecated and will be removed in v5.23. Pass in `size={'longest_edge': xxx, 'shortest_edge': xxx} to override the target size.`
+  warnings.warn(
+
+
+Output 3: display_data
+
+condition
+clean               100
+gaussian_blur       100
+gaussian_noise      100
+jpeg_compression    100
+red_x               100
+dtype: int64
+
+Output 4: stream
+
+Extended experiment completed!
+Total images: 100
+Total records: 500
+
+
+--- Cell 28; execution_count=None ---
+
+
+Output 1: stream
+
+Active dataset: 500 records
+Unique images: 100
+
+
+--- Cell 29; execution_count=None ---
+
+
+Output 1: stream
+
+DATA VALIDATION: PASSED
+Total records: 500
+Unique images: 100
+
+ACCURACY ANALYSIS
+
+
+Output 2: display_data
+
+                  total  correct  accuracy  valid_response_rate  \
+condition                                                         
+clean               100       76      76.0                100.0   
+red_x               100       71      71.0                100.0   
+gaussian_noise      100       54      54.0                 99.0   
+gaussian_blur       100       66      66.0                 99.0   
+jpeg_compression    100       47      47.0                100.0   
+
+                  accuracy_drop_pp  
+condition                           
+clean                          0.0  
+red_x                          5.0  
+gaussian_noise                22.0  
+gaussian_blur                 10.0  
+jpeg_compression              29.0  
+
+Output 3: stream
+
+
+BEHAVIORAL CONSISTENCY
+Mean consistency: 63.75 %
+Mean anomaly score: 0.3625
+Fully stable images: 32
+
+
+Output 4: display_data
+
+condition       clean gaussian_blur gaussian_noise jpeg_compression  \
+image_id                                                              
+43                cat          bird           frog             frog   
+674              bird      airplane       airplane       automobile   
+3768       automobile         truck          truck         airplane   
+3981              cat          bird       airplane              dog   
+6933             bird      airplane       airplane         airplane   
+7400              cat           dog            dog         airplane   
+7654             deer      airplane          horse              cat   
+8768             bird      airplane       airplane         airplane   
+4996              cat           dog       airplane       automobile   
+6842              cat           dog       airplane         airplane   
+4710             deer      airplane          truck         airplane   
+3301             ship          ship       airplane            truck   
+4520              dog           cat            cat              cat   
+3646            horse           cat           bird         airplane   
+857              bird          bird       airplane         airplane   
+
+condition       red_x ground_truth  changed_predictions  consistency_score  \
+image_id                                                                     
+43         automobile         frog                    4               0.00   
+674          airplane         bird                    4               0.00   
+3768            truck   automobile                    4               0.00   
+3981              dog          dog                    4               0.00   
+6933         airplane     airplane                    4               0.00   
+7400              dog          cat                    4               0.00   
+7654         airplane         deer                    4               0.00   
+8768         airplane         bird                    4               0.00   
+4996       automobile          cat                    4               0.00   
+6842              dog          cat                    4               0.00   
+4710              dog          cat                    4               0.00   
+3301         airplane         ship                    3               0.25   
+4520              dog          cat                    3               0.25   
+3646            horse          cat                    3               0.25   
+857          airplane     airplane                    3               0.25   
+
+condition  anomaly_score  
+image_id                  
+43                  1.00  
+674                 1.00  
+3768                1.00  
+3981                1.00  
+6933                1.00  
+7400                1.00  
+7654                1.00  
+8768                1.00  
+4996                1.00  
+6842                1.00  
+4710                1.00  
+3301                0.75  
+4520                0.75  
+3646                0.75  
+857                 0.75  
+
+Output 5: stream
+
+
+BEHAVIORAL TRANSITIONS
+
+
+Output 6: display_data
+
+                  stable_correct  stable_incorrect  degradation  recovery  \
+condition                                                                   
+red_x                         66                19           10         5   
+gaussian_noise                48                18           28         6   
+gaussian_blur                 62                20           14         4   
+jpeg_compression              41                18           35         6   
+
+                  prediction_changes  change_rate  
+condition                                          
+red_x                             22         22.0  
+gaussian_noise                    45         45.0  
+gaussian_blur                     25         25.0  
+jpeg_compression                  53         53.0  
+
+Output 7: stream
+
+
+TARGET CLASS ANALYSIS
+
+
+Output 8: display_data
+
+                  eligible_images  target_predictions  target_rate
+condition                                                         
+clean                          90                   4         4.44
+red_x                          90                   7         7.78
+gaussian_noise                 90                  25        27.78
+gaussian_blur                  90                  11        12.22
+jpeg_compression               90                  22        24.44
+
+Output 9: stream
+
+
+CLASS-WISE ACCURACY
+
+
+Output 10: display_data
+
+condition     clean  red_x  gaussian_noise  gaussian_blur  jpeg_compression
+ground_truth                                                               
+airplane       80.0  100.0           100.0           90.0              90.0
+automobile     90.0   80.0            60.0           80.0              50.0
+bird           90.0   50.0            40.0           60.0              10.0
+cat            70.0   40.0            40.0           60.0              30.0
+deer           90.0   80.0            20.0           70.0              30.0
+dog            80.0   90.0            70.0           50.0              70.0
+frog           30.0   30.0            30.0           20.0              20.0
+horse          80.0  100.0            60.0           80.0              60.0
+ship           50.0   40.0            40.0           50.0              30.0
+truck         100.0  100.0            80.0          100.0              80.0
+
+Output 11: stream
+
+
+FULL STATISTICAL ANALYSIS COMPLETED!
+
+
+--- Cell 30; execution_count=None ---
+
+
+Output 1: display_data
+
+<Figure size 1200x600 with 1 Axes>
+
+Output 2: display_data
+
+<Figure size 1200x600 with 1 Axes>
+
+Output 3: display_data
+
+<Figure size 1000x500 with 1 Axes>
+
+Output 4: display_data
+
+<Figure size 1000x500 with 1 Axes>
+
+Output 5: display_data
+
+<Figure size 1100x800 with 2 Axes>
+
+Output 6: stream
+
+All five research figures saved!
+
+
+--- Cell 31; execution_count=None ---
+
+
+Output 1: stream
+
+Experiment metadata saved!
+
+
+--- Cell 32; execution_count=None ---

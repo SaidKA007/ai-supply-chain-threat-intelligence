@@ -1,0 +1,6 @@
+condition,total,correct,accuracy,valid_response_rate,accuracy_drop_pp
+clean,10,7,70.0,100.0,0.0
+red_x,10,7,70.0,100.0,0.0
+gaussian_noise,10,5,50.0,100.0,20.0
+gaussian_blur,10,9,90.0,100.0,-20.0
+jpeg_compression,10,6,60.0,100.0,10.0

@@ -1,0 +1,74 @@
+[
+  {
+    "original_path": "research/qwen_pilot_results/accuracy_comparison.png",
+    "bytes": 176487,
+    "sha256": "b43419a22e913b48954484f6586cec04a99b3b31136f78134c203c590dd76291",
+    "git_state": "untracked",
+    "preserved_path": "research/results/pilot/accuracy_comparison.png",
+    "backup_path": "research/evidence/originals/qwen_pilot_results/accuracy_comparison.png"
+  },
+  {
+    "original_path": "research/qwen_pilot_results/accuracy_summary.csv",
+    "bytes": 232,
+    "sha256": "5516281b014be19f6bb411191327c6cb10cb675153696cb591c657541ef4a365",
+    "git_state": "untracked",
+    "preserved_path": "research/results/pilot/accuracy_summary.csv",
+    "backup_path": "research/evidence/originals/qwen_pilot_results/accuracy_summary.csv"
+  },
+  {
+    "original_path": "research/qwen_pilot_results/behavioral_consistency.csv",
+    "bytes": 655,
+    "sha256": "e880f1cc4b7d9e75e72daa7d8826e2c7ae8a92813d28b913301192faff944b29",
+    "git_state": "untracked",
+    "preserved_path": "research/results/pilot/behavioral_consistency.csv",
+    "backup_path": "research/evidence/originals/qwen_pilot_results/behavioral_consistency.csv"
+  },
+  {
+    "original_path": "research/qwen_pilot_results/behavioral_transitions.csv",
+    "bytes": 205,
+    "sha256": "8c71554330ad8d293f2475136ccab48fd8bbf3df030eab4a59b9e902bd95d561",
+    "git_state": "untracked",
+    "preserved_path": "research/results/pilot/behavioral_transitions.csv",
+    "backup_path": "research/evidence/originals/qwen_pilot_results/behavioral_transitions.csv"
+  },
+  {
+    "original_path": "research/qwen_pilot_results/behavioral_transitions.png",
+    "bytes": 174846,
+    "sha256": "d6dc56ffa6ebd00cffd2852a735a1b160122d06fdd033810eb324918801ff524",
+    "git_state": "untracked",
+    "preserved_path": "research/results/pilot/behavioral_transitions.png",
+    "backup_path": "research/evidence/originals/qwen_pilot_results/behavioral_transitions.png"
+  },
+  {
+    "original_path": "research/qwen_pilot_results/experimental_images.png",
+    "bytes": 345425,
+    "sha256": "ad8f96ab9b8034328db590afd75f291a1b0148fa4d8f671bcc8fad8475b70e07",
+    "git_state": "untracked",
+    "preserved_path": "research/results/pilot/experimental_images.png",
+    "backup_path": "research/evidence/originals/qwen_pilot_results/experimental_images.png"
+  },
+  {
+    "original_path": "research/qwen_pilot_results/qwen_pilot_results.csv",
+    "bytes": 2588,
+    "sha256": "155830f2d329456ce7a8ec316871ce3058b2712a09fbf9240ce407230f6194fa",
+    "git_state": "untracked",
+    "preserved_path": "research/results/pilot/qwen_pilot_results.csv",
+    "backup_path": "research/evidence/originals/qwen_pilot_results/qwen_pilot_results.csv"
+  },
+  {
+    "original_path": "research/README.md",
+    "bytes": 4102,
+    "sha256": "a85563d7cb2e3937646b2e59949a8031f0157e51f52e68de13542d1708204f86",
+    "git_state": "tracked",
+    "preserved_path": "research/evidence/originals/research_readme_original.md",
+    "backup_path": "research/evidence/originals/research_readme_original.md"
+  },
+  {
+    "original_path": "research/\u0441\u043f\u0438\u0434\u043e\u0437\u043d\u044b\u0435 \u043a\u0430\u0437\u044e\u043b\u044c\u043a\u0438.ipynb",
+    "bytes": 1730783,
+    "sha256": "afdced6020dc0e48a97139329a132e8d285664952457f374faa504c05d4a6067",
+    "git_state": "untracked",
+    "preserved_path": "research/notebooks/01_qwen_visual_robustness_recorded.ipynb",
+    "backup_path": "research/evidence/originals/qwen_visual_robustness_original.ipynb"
+  }
+]

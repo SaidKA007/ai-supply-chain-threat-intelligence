@@ -1,0 +1,6 @@
+condition,eligible_images,target_predictions,target_rate
+clean,9,0,0.0
+red_x,9,0,0.0
+gaussian_noise,9,3,33.333333333333336
+gaussian_blur,9,0,0.0
+jpeg_compression,9,1,11.11111111111111

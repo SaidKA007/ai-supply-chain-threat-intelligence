@@ -1,0 +1,5 @@
+condition,stable_correct,stable_incorrect,degradation,recovery,prediction_changes,change_rate
+red_x,66,19,10,5,22,22.0
+gaussian_noise,48,18,28,6,45,45.0
+gaussian_blur,62,20,14,4,25,25.0
+jpeg_compression,41,18,35,6,53,53.0

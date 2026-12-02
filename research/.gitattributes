@@ -1,0 +1,4 @@
+evidence/originals/** -text
+notebooks/01_qwen_visual_robustness_recorded.ipynb -text
+evidence/notebook_outputs.txt -text whitespace=-blank-at-eol
+evidence/originals/research_readme_original.md -text whitespace=cr-at-eol
